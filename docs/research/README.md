@@ -67,6 +67,12 @@ The people and crews whose techniques we studied, one file each, with what Limin
 | --- | --- |
 | [visionOS Simulator automation](visionos-sim-automation/README.md) | How to drive and measure the visionOS Simulator from Claude Code: MCP servers, Apple tooling, GUI automation, performance measurement |
 
+## Broadcasting
+
+| Doc | Contents |
+| --- | --- |
+| [Liminal as a 24/7 broadcast](liminal-24-7-streaming.md) | November 23, 2026 brief that led to the headless Linux broadcaster ([liminal_live](https://github.com/pj4533/liminal_live)): hosting, budget, port plan. Historical: the stream now runs on a Vast GPU host |
+
 ## Conventions
 
 - One topic per folder, with an index when a folder has more than two notes. Folder names are topics, file names drop the topic prefix.
