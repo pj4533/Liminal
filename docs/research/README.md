@@ -71,7 +71,7 @@ The people and crews whose techniques we studied, one file each, with what Limin
 
 | Doc | Contents |
 | --- | --- |
-| [Liminal as a 24/7 broadcast](liminal-24-7-streaming.md) | November 23, 2026 brief that led to the headless Linux broadcaster ([liminal_live](https://github.com/pj4533/liminal_live)): hosting, budget, port plan. Historical: the stream now runs on a Vast GPU host |
+| [Liminal as a 24/7 broadcast](liminal-24-7-streaming.md) | November 23, 2026 brief that led to the headless Linux broadcaster: hosting, budget, port plan. Historical: the stream now runs on a Vast GPU host |
 
 ## Conventions
 
