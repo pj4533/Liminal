@@ -63,8 +63,6 @@ def ken_burns(t):
 def uniforms(t):
     s, ox, oy = ken_burns(t)
     c = color_cycle(t)
-    hb = (0.35 + 0.65 * c) * mix(tri(i, 0.15, 0.40, 0.55), tri(i, 0.25, 0.65, 0.75))
-    hw = min(c * mix(tri(i, 0.02, 0.12, 0.24), tri(i, 0.05, 0.28, 0.40)), 0.20, 0.065 / max(hb, 1e-3))
     return {"time": t, "kenBurnsScale": s, "kenBurnsOffsetX": ox, "kenBurnsOffsetY": oy,
             "distortionAmplitude": distortion(t), "distortionSpeed": 0.08,
             "logSphereAmount": log_sphere(t), "fractalNoiseAmount": fractal_noise(t),
